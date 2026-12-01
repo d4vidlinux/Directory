@@ -43,7 +43,7 @@ Options
 
 1. Clone the repository:
 ```bash
-    git clone https://github.com/d4vidlinux/janus.git
+    git clone https://github.com/d4vidlinux/JanusEnumeration.git
     cd janus
 ```
 
